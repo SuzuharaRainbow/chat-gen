@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>本地对话助手</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <header class="persona-card">
+        <div class="persona-header">
+          <div>
+            <p class="persona-subtitle">ART DIRECTOR</p>
+            <h1>人设美术指导提示</h1>
+          </div>
+          <div class="persona-actions">
+            <input id="personaSeed" placeholder="可选：输入中文意图" />
+            <button id="refreshPersona">刷新提示</button>
+          </div>
+        </div>
+        <div class="persona-body">
+          <div class="persona-hero">
+            <h2 id="personaTitle">等待描述</h2>
+            <p id="personaDescription">点击「刷新提示」生成角色形象描述，指导下方主对话。</p>
+          </div>
+          <div class="persona-tags" id="personaTags"></div>
+          <pre id="personaDisplay" class="persona-raw">尚未生成提示。</pre>
+        </div>
+      </header>
+
+      <section class="chat-panel">
+        <div class="messages" id="messages">
+          <div class="message assistant intro">
+            欢迎使用本地对话助手！先输入创作需求，或刷新上方人设提示以获取生成灵感。
+          </div>
+        </div>
+        <form id="chatForm" autocomplete="off" class="chat-input">
+          <textarea
+            id="chatInput"
+            rows="2"
+            placeholder="输入消息，与助手协作创作…"
+          ></textarea>
+          <div class="chat-actions">
+            <button type="submit" id="sendButton">发送</button>
+          </div>
+        </form>
+      </section>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

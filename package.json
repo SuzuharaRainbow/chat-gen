@@ -1,0 +1,21 @@
+{
+  "name": "chat_gen",
+  "version": "0.1.0",
+  "description": "本地多模态创作平台的原型工程，包含 Node BFF 与简易 UI。",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server/index.js",
+    "start": "node server/index.js",
+    "chat": "node scripts/chat-cli.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "openai": "^6.8.1"
+  },
+  "devDependencies": {}
+}
